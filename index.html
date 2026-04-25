@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sere Innovations — Helping Farmers Hatch Their Own Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green-dark:   #1e3d1f;
+      --green-mid:    #2f6b31;
+      --green-light:  #4a9e4d;
+      --green-pale:   #d4edcc;
+      --green-faint:  #eef7eb;
+      --amber:        #c97b1a;
+      --amber-light:  #f5e4c3;
+      --cream:        #faf8f3;
+      --warm-white:   #ffffff;
+      --text-dark:    #1a2a1b;
+      --text-mid:     #3d5240;
+      --text-soft:    #6b7c6d;
+      --border:       #d8e8d4;
+      --shadow:       rgba(30, 61, 31, 0.10);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── NAV ─────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(250, 248, 243, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 5vw;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      font-family: 'Lora', serif;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--green-dark);
+      letter-spacing: -0.01em;
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none;
+    }
+    .nav-logo-icon {
+      width: 34px; height: 34px;
+      background: var(--green-mid);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.875rem; font-weight: 500;
+      color: var(--text-mid); text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--green-mid); }
+    .nav-cta {
+      background: var(--green-mid); color: #fff;
+      padding: 0.5rem 1.25rem; border-radius: 8px;
+      font-size: 0.875rem; font-weight: 600;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .nav-cta:hover { background: var(--green-dark); transform: translateY(-1px); }
+
+    /* hamburger */
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--green-dark); border-radius: 2px; transition: all 0.3s; }
+    .mobile-menu {
+      display: none; position: fixed; top: 64px; left: 0; right: 0; bottom: 0;
+      background: var(--cream); z-index: 99;
+      flex-direction: column; padding: 2rem 5vw; gap: 1.5rem;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 1.125rem; font-weight: 500; color: var(--text-dark); text-decoration: none; padding: 0.5rem 0; border-bottom: 1px solid var(--border); }
+    .mobile-menu .mobile-cta { background: var(--green-mid); color: #fff; padding: 0.875rem; border-radius: 10px; text-align: center; margin-top: 0.5rem; font-weight: 600; }
+
+    /* ─── HERO ────────────────────────────────────────── */
+    .hero {
+      padding: 80px 5vw 70px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1180px;
+      margin: 0 auto; 
+  background: linear-gradient(135deg, #eef7eb 0%, #f8fff5 100%);
+    
+}
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--green-faint); border: 1px solid var(--green-pale);
+      color: var(--green-mid); font-size: 0.78rem; font-weight: 600;
+      padding: 0.35rem 0.9rem; border-radius: 100px;
+      margin-bottom: 1.25rem; letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    .hero-tag::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--green-light); }
+    .hero h1 {
+      font-family: 'Lora', serif;
+      font-size: clamp(2.1rem, 4vw, 3.1rem);
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--green-dark);
+      letter-spacing: -0.02em;
+      margin-bottom: 1.1rem; 
+  letter-spacing: -0.03em;
+
+    } 
+
+    <p style="font-size:0.85rem;margin-top:10px;color:var(--text-soft);">
+  Trusted by small poultry farmers across India
+</p> 
+.btn-primary {
+  box-shadow: 0 6px 18px rgba(47,107,49,0.3);
+}
+    .hero h1 em { font-style: italic; color: var(--green-mid); }
+    .hero-sub {
+      font-size: 1.05rem; color: var(--text-mid); line-height: 1.7;
+      max-width: 480px; margin-bottom: 2rem;
+    }
+    .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--green-mid); color: #fff;
+      padding: 0.85rem 1.75rem; border-radius: 10px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(47,107,49,0.25);
+    }
+    .btn-primary:hover { background: var(--green-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(47,107,49,0.3); }
+    .btn-secondary {
+      background: transparent; color: var(--green-mid);
+      padding: 0.85rem 1.75rem; border-radius: 10px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none;
+      border: 1.5px solid var(--green-mid);
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-secondary:hover { background: var(--green-faint); transform: translateY(-2px); }
+
+    /* Hero Visual */
+    .hero-visual {
+      display: flex; align-items: center; justify-content: center;
+    }
+    .incubator-card {
+      background: #fff;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 40px var(--shadow);
+      padding: 2rem;
+      width: 100%; max-width: 380px;
+      position: relative;
+      overflow: hidden;
+    }
+    .incubator-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--green-mid), var(--green-light));
+    }
+    .card-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 1.5rem;
+    }
+    .card-header-title { font-family: 'Lora', serif; font-weight: 700; font-size: 0.95rem; color: var(--green-dark); }
+    .card-status {
+      background: var(--green-faint); color: var(--green-mid);
+      font-size: 0.72rem; font-weight: 600; padding: 0.25rem 0.7rem;
+      border-radius: 100px; border: 1px solid var(--green-pale);
+    }
+    /* egg illustration */
+    .egg-display {
+      background: var(--green-faint);
+      border-radius: 14px;
+      padding: 1.5rem;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    .egg-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px;
+    }
+    .egg {
+      width: 36px; height: 44px;
+      background: linear-gradient(160deg, #fff8e7 20%, #f5e4b0);
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      border: 1.5px solid #e8d48a;
+      box-shadow: inset -4px -4px 8px rgba(0,0,0,0.06), 0 2px 4px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+      animation: eggSway 3s ease-in-out infinite;
+    }
+    .egg:nth-child(2) { animation-delay: 0.3s; }
+    .egg:nth-child(3) { animation-delay: 0.6s; }
+    .egg:nth-child(4) { animation-delay: 0.9s; }
+    .egg:nth-child(5) { animation-delay: 1.2s; }
+    .egg:nth-child(6) { animation-delay: 0.15s; }
+    .egg:nth-child(7) { animation-delay: 0.45s; }
+    .egg.hatching {
+      background: linear-gradient(160deg, #d4edcc 20%, #a8d5a2);
+      border-color: var(--green-light);
+    }
+    @keyframes eggSway {
+      0%, 100% { transform: rotate(-3deg); }
+      50% { transform: rotate(3deg); }
+    }
+    .card-stats {
+      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0.75rem;
+    }
+    .stat-item {
+      background: var(--cream); border-radius: 10px;
+      padding: 0.75rem 0.5rem; text-align: center;
+      border: 1px solid var(--border);
+    }
+    .stat-value {
+      font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 700;
+      color: var(--green-dark); display: block; margin-bottom: 2px;
+    }
+    .stat-label { font-size: 0.68rem; color: var(--text-soft); font-weight: 500; }
+
+    /* ─── SECTION BASE ───────────────────────────────── */
+    section { padding: 80px 5vw; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--green-mid);
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-family: 'Lora', serif;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 700; color: var(--green-dark);
+      line-height: 1.22; letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .section-sub {
+      font-size: 1rem; color: var(--text-mid); line-height: 1.7;
+      max-width: 560px;
+    }
+
+    /* ─── PROBLEM ────────────────────────────────────── */
+    .problem-section { background: var(--green-dark); }
+    .problem-section .section-label { color: var(--green-pale); }
+    .problem-section .section-title { color: #fff; }
+    .problem-section .section-sub { color: rgba(255,255,255,0.65); }
+    .problem-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem; margin-top: 3rem;
+    }
+    .problem-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px; padding: 1.5rem;
+      transition: background 0.2s;
+    }
+    .problem-card:hover { background: rgba(255,255,255,0.1); }
+    .problem-icon {
+      width: 44px; height: 44px; border-radius: 10px;
+      background: rgba(255,255,255,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem; margin-bottom: 1rem;
+    }
+    .problem-card h3 { font-size: 0.95rem; font-weight: 600; color: #fff; margin-bottom: 0.5rem; }
+    .problem-card p { font-size: 0.875rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+
+    /* ─── SOLUTION ───────────────────────────────────── */
+    .solution-section { background: var(--cream); }
+    .solution-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .solution-visual {
+      background: var(--green-faint);
+      border-radius: 20px; border: 1px solid var(--green-pale);
+      padding: 2.5rem;
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    .solution-step {
+      display: flex; align-items: flex-start; gap: 1rem;
+      background: #fff; border-radius: 12px; padding: 1rem 1.25rem;
+      border: 1px solid var(--border);
+      opacity: 0; transform: translateY(16px);
+      animation: fadeUp 0.5s ease forwards;
+    }
+    .solution-step:nth-child(2) { animation-delay: 0.15s; }
+    .solution-step:nth-child(3) { animation-delay: 0.3s; }
+    .solution-step:nth-child(4) { animation-delay: 0.45s; }
+    @keyframes fadeUp { to { opacity: 1; transform: none; } }
+    .step-num {
+      width: 28px; height: 28px; border-radius: 7px;
+      background: var(--green-mid); color: #fff;
+      font-size: 0.75rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-text h4 { font-size: 0.875rem; font-weight: 600; color: var(--green-dark); margin-bottom: 2px; }
+    .step-text p { font-size: 0.8rem; color: var(--text-soft); line-height: 1.5; }
+    .solution-content .section-sub { margin-bottom: 1.5rem; }
+    .solution-highlight {
+      display: flex; align-items: center; gap: 0.75rem;
+      background: var(--amber-light); border-left: 3px solid var(--amber);
+      border-radius: 0 10px 10px 0; padding: 1rem 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .solution-highlight p { font-size: 0.9rem; color: #7a4a0a; font-weight: 500; line-height: 1.5; }
+
+    /* ─── FEATURES ───────────────────────────────────── */
+    .features-section { background: #fff; }
+    .features-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem; margin-top: 3rem;
+    }
+    .feature-card {
+      border: 1px solid var(--border); border-radius: 16px;
+      padding: 1.75rem; background: var(--cream);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px var(--shadow);
+      border-color: var(--green-pale);
+    }
+    .feature-icon-wrap {
+      width: 52px; height: 52px; border-radius: 13px;
+      background: var(--green-faint); border: 1px solid var(--green-pale);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin-bottom: 1.1rem;
+    }
+    .feature-card h3 { font-size: 1rem; font-weight: 600; color: var(--green-dark); margin-bottom: 0.5rem; }
+    .feature-card p { font-size: 0.875rem; color: var(--text-soft); line-height: 1.6; }
+
+    /* ─── BENEFITS ───────────────────────────────────── */
+    .benefits-section { background: var(--green-faint); }
+    .benefits-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem; margin-top: 3rem;
+    }
+    .benefit-item { text-align: center; padding: 1.5rem 1rem; }
+    .benefit-icon {
+      width: 56px; height: 56px; border-radius: 50%;
+      background: var(--green-mid); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem; margin: 0 auto 1rem;
+      box-shadow: 0 4px 14px rgba(47,107,49,0.3);
+    }
+    .benefit-item h3 { font-size: 1rem; font-weight: 600; color: var(--green-dark); margin-bottom: 0.4rem; }
+    .benefit-item p { font-size: 0.875rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* ─── USP / PRICE ────────────────────────────────── */
+    .usp-section { background: var(--cream); }
+    .usp-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;
+    }
+    .price-block {
+      background: var(--green-dark); border-radius: 20px;
+      padding: 2.5rem; color: #fff; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .price-block::after {
+      content: '';
+      position: absolute; bottom: -30px; right: -30px;
+      width: 120px; height: 120px; border-radius: 50%;
+      background: rgba(255,255,255,0.04);
+    }
+    .price-tag { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-pale); margin-bottom: 0.5rem; }
+    .price-amount {
+      font-family: 'Lora', serif; font-size: 3.5rem; font-weight: 700;
+      color: #fff; line-height: 1; margin-bottom: 0.25rem;
+    }
+    .price-note { font-size: 0.85rem; color: rgba(255,255,255,0.55); margin-bottom: 1.5rem; }
+    .price-divider { border: none; border-top: 1px solid rgba(255,255,255,0.15); margin: 1.5rem 0; }
+    .price-features { text-align: left; display: flex; flex-direction: column; gap: 0.6rem; }
+    .price-feat { display: flex; align-items: center; gap: 0.6rem; font-size: 0.875rem; color: rgba(255,255,255,0.8); }
+    .price-feat::before { content: '✓'; color: var(--green-light); font-weight: 700; flex-shrink: 0; }
+    .usp-points { display: flex; flex-direction: column; gap: 1.25rem; }
+    .usp-row {
+      display: flex; align-items: flex-start; gap: 1rem;
+      padding: 1.1rem 1.25rem; background: #fff;
+      border-radius: 12px; border: 1px solid var(--border);
+    }
+    .usp-dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--green-mid); flex-shrink: 0; margin-top: 5px;
+    }
+    .usp-row h4 { font-size: 0.9rem; font-weight: 600; color: var(--green-dark); margin-bottom: 2px; }
+    .usp-row p { font-size: 0.82rem; color: var(--text-soft); line-height: 1.5; }
+
+    /* ─── TRUST ──────────────────────────────────────── */
+    .trust-section { background: var(--amber-light); }
+    .trust-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+    .trust-pillars { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
+    .trust-pillar {
+      display: flex; align-items: flex-start; gap: 1rem;
+    }
+    .trust-pillar-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: rgba(201, 123, 26, 0.15); border: 1px solid rgba(201, 123, 26, 0.25);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .trust-pillar h4 { font-size: 0.9rem; font-weight: 600; color: #5a3210; margin-bottom: 3px; }
+    .trust-pillar p { font-size: 0.83rem; color: #7a5230; line-height: 1.6; }
+    .trust-quote-area {
+      background: #fff; border-radius: 18px; padding: 2rem;
+      border: 1px solid rgba(201, 123, 26, 0.2);
+    }
+    .trust-quote-area h3 {
+      font-family: 'Lora', serif; font-size: 1.1rem; font-weight: 700;
+      color: #5a3210; margin-bottom: 1rem; line-height: 1.4;
+    }
+    .trust-statement {
+      font-size: 0.9rem; color: #7a5230; line-height: 1.7; margin-bottom: 1rem;
+    }
+    .trust-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(201, 123, 26, 0.1); border-radius: 100px;
+      padding: 0.4rem 0.9rem; font-size: 0.75rem; font-weight: 600; color: #7a4a0a;
+    }
+
+    /* ─── WHO IT'S FOR ───────────────────────────────── */
+    .who-section { background: #fff; }
+    .who-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem; margin-top: 2.5rem;
+    }
+    .who-card {
+      border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 1.5rem 1.25rem; text-align: center;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .who-card:hover { border-color: var(--green-light); background: var(--green-faint); }
+    .who-card .who-emoji { font-size: 2rem; margin-bottom: 0.75rem; display: block; }
+    .who-card h3 { font-size: 0.95rem; font-weight: 600; color: var(--green-dark); margin-bottom: 0.35rem; }
+    .who-card p { font-size: 0.8rem; color: var(--text-soft); line-height: 1.5; }
+
+    /* ─── CTA ────────────────────────────────────────── */
+    .cta-section {
+      background: var(--green-mid);
+      text-align: center;
+      padding: 90px 5vw;
+    }
+    .cta-section .section-label { color: rgba(255,255,255,0.6); }
+    .cta-section .section-title { color: #fff; margin: 0 auto 1rem; max-width: 620px; }
+    .cta-section .section-sub { color: rgba(255,255,255,0.7); margin: 0 auto 2.5rem; }
+    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    .btn-white {
+      background: #fff; color: var(--green-dark);
+      padding: 0.9rem 2rem; border-radius: 10px;
+      font-weight: 700; font-size: 0.95rem; text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.2); }
+    .btn-ghost {
+      background: transparent; color: #fff;
+      padding: 0.9rem 2rem; border-radius: 10px;
+      font-weight: 600; font-size: 0.95rem; text-decoration: none;
+      border: 1.5px solid rgba(255,255,255,0.45);
+      transition: background 0.2s;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,0.1); }
+
+    /* inquiry form */
+    .cta-form {
+      display: flex; gap: 0.75rem; justify-content: center;
+      flex-wrap: wrap; margin-top: 2rem; max-width: 520px; margin-inline: auto;
+    }
+    .cta-form input {
+      flex: 1; min-width: 220px;
+      padding: 0.85rem 1.1rem; border-radius: 10px;
+      border: none; outline: none;
+      font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+    .cta-form button {
+      background: var(--green-dark); color: #fff;
+      padding: 0.85rem 1.5rem; border-radius: 10px;
+      font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.9rem;
+      border: none; cursor: pointer;
+      transition: background 0.2s;
+    }
+    .cta-form button:hover { background: #122413; }
+    .cta-note { font-size: 0.78rem; color: rgba(255,255,255,0.5); margin-top: 0.75rem; }
+
+    /* ─── FOOTER ─────────────────────────────────────── */
+    footer {
+      background: var(--green-dark); color: rgba(255,255,255,0.6);
+      padding: 40px 5vw;
+    }
+    .footer-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 1.5rem;
+    }
+    .footer-brand {
+      font-family: 'Lora', serif; font-weight: 700;
+      font-size: 1.05rem; color: #fff;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .footer-brand-icon {
+      width: 30px; height: 30px; border-radius: 7px;
+      background: var(--green-mid);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .footer-tagline { font-size: 0.8rem; color: rgba(255,255,255,0.45); margin-top: 2px; }
+    .footer-contact { text-align: right; font-size: 0.83rem; line-height: 1.7; }
+    .footer-contact a { color: var(--green-pale); text-decoration: none; }
+    .footer-divider { border: none; border-top: 1px solid rgba(255,255,255,0.08); margin: 1.5rem 0 1rem; max-width: 1100px; margin-inline: auto; }
+    .footer-bottom { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; font-size: 0.75rem; flex-wrap: wrap; gap: 0.5rem; }
+
+    /* ─── RESPONSIVE ─────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+      .hero-sub { margin-inline: auto; }
+      .hero-actions { justify-content: center; }
+      .hero-visual { justify-content: center; }
+      .solution-inner, .usp-inner, .trust-inner { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-contact { text-align: left; }
+      .footer-bottom { flex-direction: column; }
+    }
+    @media (max-width: 640px) {
+      nav { padding: 0 4vw; }
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      section { padding: 60px 4vw; }
+      .hero { padding: 50px 4vw 50px; }
+      .incubator-card { max-width: 100%; }
+      .egg { width: 28px; height: 34px; }
+    }
+
+    /* scroll reveal */
+    .reveal {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+        <ellipse cx="12" cy="13" rx="7" ry="9" fill="white" opacity="0.9"/>
+        <path d="M12 4 Q14 1 16 3" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    Sere Innovations
+  </a>
+  <ul class="nav-links">
+    <li><a href="#problem">The Problem</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#who">Who It's For</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a href="#inquire" class="nav-cta">Enquire Now</a>
+  <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#problem" onclick="toggleMenu()">The Problem</a>
+  <a href="#features" onclick="toggleMenu()">Features</a>
+  <a href="#who" onclick="toggleMenu()">Who It's For</a>
+  <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+  <a href="#inquire" class="mobile-cta" onclick="toggleMenu()">Enquire Now</a>
+</div>
+
+<!-- HERO -->
+<section style="padding:0">
+  <div class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">Smart Poultry Incubation</span>
+      <h1>Helping farmers<br><em>hatch their own</em><br>future.</h1>
+      <p class="hero-sub">
+        Sere Innovations builds simple, affordable smart incubators that give small poultry farmers full control over their hatching — no hatchery visits, no extra costs, no middlemen.
+      </p>
+      <div class="hero-actions">
+        <a href="#inquire" class="btn-primary">Request a Demo</a>
+        <a href="#features" class="btn-secondary">See How It Works</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="incubator-card">
+        <div class="card-header">
+          <span class="card-header-title">Smart Incubator — Active</span>
+          <span class="card-status">● Running</span>
+        </div>
+        <div class="egg-display">
+          <div class="egg-grid">
+            <div class="egg"></div>
+            <div class="egg"></div>
+            <div class="egg hatching"></div>
+            <div class="egg"></div>
+            <div class="egg"></div>
+            <div class="egg"></div>
+            <div class="egg hatching"></div>
+            <div class="egg"></div>
+            <div class="egg"></div>
+            <div class="egg"></div>
+          </div>
+        </div>
+        <div class="card-stats">
+          <div class="stat-item">
+            <span class="stat-value">37.8°</span>
+            <span class="stat-label">Temp (°C)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">65%</span>
+            <span class="stat-label">Humidity</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">Day 14</span>
+            <span class="stat-label">Cycle</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem-section" id="problem">
+  <div class="container">
+    <p class="section-label reveal">The Reality on the Ground</p>
+    <h2 class="section-title reveal">Small farmers produce the eggs — but someone else controls the chicks.</h2>
+    <p class="section-sub reveal">For most small poultry farmers, hatching isn't independent. Every chick cycle means cost, delay, and dependence on someone else's timeline.</p>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="problem-icon">🏭</div>
+        <h3>Dependent on External Hatcheries</h3>
+        <p>Farmers must travel to and rely on commercial hatcheries for every batch of chicks — taking control out of their hands.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">💸</div>
+        <h3>Rising Costs at Every Cycle</h3>
+        <p>Purchasing chicks from hatcheries adds a recurring cost that eats into already thin margins for small-scale operations.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">⏳</div>
+        <h3>Operational Delays</h3>
+        <p>Hatchery schedules don't match the farmer's needs. Delays mean empty pens, idle time, and lost income.</p>
+      </div>
+      <div class="problem-card reveal">
+        <div class="problem-icon">🔗</div>
+        <h3>Loss of Self-Reliance</h3>
+        <p>When chick supply is in someone else's hands, the farmer loses control over their own farm's growth and planning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution-section" id="solution">
+  <div class="container">
+    <div class="solution-inner">
+      <div class="solution-visual">
+        <div class="solution-step">
+          <div class="step-num">1</div>
+          <div class="step-text">
+            <h4>Place Your Eggs</h4>
+            <p>Load your own fertile eggs directly into the incubator tray. No external inputs required.</p>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-num">2</div>
+          <div class="step-text">
+            <h4>Switch On & Walk Away</h4>
+            <p>The incubator automatically maintains the right temperature, humidity, and turning — no monitoring needed.</p>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <h4>Check Egg Progress</h4>
+            <p>Use the built-in candling support to monitor egg development and track your batch health.</p>
+          </div>
+        </div>
+        <div class="solution-step">
+          <div class="step-num">4</div>
+          <div class="step-text">
+            <h4>Hatch Your Own Chicks</h4>
+            <p>In about 21 days, your chicks hatch — fully from your farm, on your terms, at a fraction of the cost.</p>
+          </div>
+        </div>
+      </div>
+      <div class="solution-content">
+        <p class="section-label reveal">The Solution</p>
+        <h2 class="section-title reveal">A smart incubator built for the farmer who just wants it to work.</h2>
+        <p class="section-sub reveal">Sere Innovations puts hatching back in the farmer's hands. Our smart incubator system handles all the complexity automatically — temperature, humidity, egg turning — so you don't have to.</p>
+        <div class="solution-highlight reveal">
+          <p>Designed from the ground up for small farmers with no technical background. If you can plug it in, you can use it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="container">
+    <p class="section-label reveal">What's Inside</p>
+    <h2 class="section-title reveal">Every feature built for practical, everyday use.</h2>
+    <p class="section-sub reveal">No unnecessary complexity. Every feature serves the farmer directly.</p>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">🌡️</div>
+        <h3>Automatic Temperature Control</h3>
+        <p>The incubator continuously monitors and regulates internal temperature to the exact level eggs need — no manual adjustments required.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">💧</div>
+        <h3>Humidity Management</h3>
+        <p>Correct humidity is critical for healthy hatching. The system manages this automatically throughout the incubation period.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">🔄</div>
+        <h3>Automatic Egg Turning</h3>
+        <p>Eggs need to be turned regularly for proper development. The incubator handles this on schedule — day and night — without any effort from you.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">👨‍🌾</div>
+        <h3>Farmer-Friendly Operation</h3>
+        <p>No technical knowledge needed. Simple controls, clear indicators — designed for people who work with their hands, not with manuals.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">🔍</div>
+        <h3>Batch Candling Support</h3>
+        <p>Track which eggs are developing well before hatch day. Early visibility helps you plan your batch and catch any issues early.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon-wrap">₹</div>
+        <h3>Affordable Setup</h3>
+        <p>Priced within reach of small and semi-urban farm operators. A one-time investment that pays for itself over the first few batches.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits-section">
+  <div class="container">
+    <p class="section-label reveal" style="text-align:center">What Changes for You</p>
+    <h2 class="section-title reveal" style="text-align:center;margin-inline:auto;max-width:560px">The difference is felt in every hatching cycle.</h2>
+    <div class="benefits-grid">
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">🎯</div>
+        <h3>Full Farm Control</h3>
+        <p>Decide when to hatch, how many to hatch, and plan your farm on your own schedule.</p>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">🔓</div>
+        <h3>Freedom from Hatcheries</h3>
+        <p>No more waiting, no more middlemen. Your eggs, your chicks, your timeline.</p>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">📉</div>
+        <h3>Lower Operating Costs</h3>
+        <p>Stop spending on purchased chicks every cycle. Hatch your own and keep more of what you earn.</p>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">🌱</div>
+        <h3>Simpler Day-to-Day</h3>
+        <p>The machine handles the hard parts. Your day stays focused on running the farm.</p>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-icon">📈</div>
+        <h3>Better Income Potential</h3>
+        <p>More control, lower costs, and consistent hatching cycles add up to a more stable and growing income.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- USP / PRICING -->
+<section class="usp-section" id="pricing">
+  <div class="container">
+    <div class="usp-inner">
+      <div class="price-block reveal">
+        <p class="price-tag">Starting Price</p>
+        <div class="price-amount">₹10,000</div>
+        <p class="price-note">Approximate. Final pricing on inquiry.</p>
+        <hr class="price-divider" />
+        <div class="price-features">
+          <div class="price-feat">Smart temperature + humidity control</div>
+          <div class="price-feat">Automatic egg turning mechanism</div>
+          <div class="price-feat">Candling / batch monitoring support</div>
+          <div class="price-feat">Farmer-friendly, no-tech-needed operation</div>
+          <div class="price-feat">Built and supported in India</div>
+        </div>
+      </div>
+      <div>
+        <p class="section-label reveal">Why Sere Innovations</p>
+        <h2 class="section-title reveal">Practical technology at a price that makes sense.</h2>
+        <div class="usp-points">
+          <div class="usp-row reveal">
+            <div class="usp-dot"></div>
+            <div>
+              <h4>Accessible Pricing</h4>
+              <p>Built to be within reach of small farm budgets — not priced for large commercial operators.</p>
+            </div>
+          </div>
+          <div class="usp-row reveal">
+            <div class="usp-dot"></div>
+            <div>
+              <h4>Zero Technical Expertise Required</h4>
+              <p>Anyone who can run a farm can run this incubator. Designed for practical, real-world use.</p>
+            </div>
+          </div>
+          <div class="usp-row reveal">
+            <div class="usp-dot"></div>
+            <div>
+              <h4>Built From Farmer Feedback</h4>
+              <p>Our product development is grounded in real conversations with small poultry farmers — not assumptions.</p>
+            </div>
+          </div>
+          <div class="usp-row reveal">
+            <div class="usp-dot"></div>
+            <div>
+              <h4>End-to-End Environment Control</h4>
+              <p>Temperature, humidity, and egg turning — all automated, all handled inside one system.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust-section">
+  <div class="container">
+    <div class="trust-inner">
+      <div>
+        <p class="section-label reveal">Why Trust Us</p>
+        <h2 class="section-title reveal" style="color:#3a2008">Built honest. Designed for real farms.</h2>
+        <div class="trust-pillars">
+          <div class="trust-pillar reveal">
+            <div class="trust-pillar-icon">🌾</div>
+            <div>
+              <h4>Grounded in Real Farmer Needs</h4>
+              <p>We didn't design this product in a lab. The features, the price, and the simplicity all came from listening to the people who will actually use it.</p>
+            </div>
+          </div>
+          <div class="trust-pillar reveal">
+            <div class="trust-pillar-icon">🔧</div>
+            <div>
+              <h4>Practical Simplicity — No Surprises</h4>
+              <p>We don't overcomplicate things. If it doesn't help the farmer, it doesn't go in the product.</p>
+            </div>
+          </div>
+          <div class="trust-pillar reveal">
+            <div class="trust-pillar-icon">🤝</div>
+            <div>
+              <h4>Transparent, Honest Communication</h4>
+              <p>We tell you what the product does and what it costs. No inflated claims, no hidden terms.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trust-quote-area reveal">
+        <h3>"Technology should serve the farmer — not confuse them."</h3>
+        <p class="trust-statement">
+          Sere Innovations was built on one core belief: that small farmers deserve tools that actually work for them — tools they can afford, understand, and rely on. Every decision we make comes back to that.
+        </p>
+        <p class="trust-statement">
+          We're an early-stage company, and we won't pretend otherwise. What we can tell you is that we're building this with care, honesty, and a genuine commitment to farmer self-reliance.
+        </p>
+        <span class="trust-badge">🌱 Field-grounded. Farmer-first.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO IT'S FOR -->
+<section class="who-section" id="who">
+  <div class="container">
+    <p class="section-label reveal" style="text-align:center">Who It's For</p>
+    <h2 class="section-title reveal" style="text-align:center;margin-inline:auto;max-width:520px">Made for the farmer. Useful for anyone building from the ground up.</h2>
+    <div class="who-grid">
+      <div class="who-card reveal">
+        <span class="who-emoji">👨‍🌾</span>
+        <h3>Small Poultry Farmers</h3>
+        <p>Rural and semi-urban farmers who raise hens and want to stop buying chicks from outside.</p>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🏡</span>
+        <h3>Poultry Farm Owners</h3>
+        <p>Established farm owners looking to expand their control over the full poultry supply chain.</p>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🌱</span>
+        <h3>Agri-Entrepreneurs</h3>
+        <p>People starting or growing an agricultural livelihood who need practical, affordable equipment.</p>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">👩‍💼</span>
+        <h3>Rural Income Builders</h3>
+        <p>Young people and families in rural areas looking for reliable, low-investment income opportunities.</p>
+      </div>
+      <div class="who-card reveal">
+        <span class="who-emoji">🔬</span>
+        <h3>Agri-Tech Early Adopters</h3>
+        <p>Forward-thinking farmers open to practical technology that simplifies and improves farm work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="inquire">
+  <div class="container">
+    <p class="section-label">Get in Touch</p>
+    <h2 class="section-title">Ready to hatch your own future?</h2>
+    <p class="section-sub">
+      Get in touch with us for a product introduction, pricing details, or to request a demo. We'll get back to you personally.
+    </p>
+    <form class="cta-form" onsubmit="handleSubmit(event)">
+      <input type="text" placeholder="Your name" required aria-label="Your name" />
+      <input type="tel" placeholder="Phone number" required aria-label="Phone number" />
+      <button type="submit">Send Enquiry</button>
+    </form>
+    <p id="formMsg" style="margin-top:1rem;font-size:0.875rem;color:rgba(255,255,255,0.9);display:none">
+      ✓ Thank you! We'll reach out to you shortly.
+    </p>
+    <p class="cta-note">Or call / WhatsApp: +91 XXXXX XXXXX &nbsp;·&nbsp; contact@sereinnovations.in</p>
+    <div class="cta-buttons" style="margin-top:2rem">
+      <a href="mailto:contact@sereinnovations.in" class="btn-white">📧 Email Us</a>
+      <a href="tel:+91XXXXXXXXXX" class="btn-ghost">📞 Call Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <div class="footer-brand-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <ellipse cx="12" cy="13" rx="7" ry="9" fill="white" opacity="0.9"/>
+          </svg>
+        </div>
+        Sere Innovations
+      </div>
+      <p class="footer-tagline">Helping farmers hatch their own future.</p>
+    </div>
+    <div class="footer-contact">
+      <p>📧 <a href="mailto:contact@sereinnovations.in">contact@sereinnovations.in</a></p>
+      <p>📞 +91 XXXXX XXXXX</p>
+      <p style="margin-top:4px;color:rgba(255,255,255,0.3);font-size:0.75rem">India · Agri-Tech</p>
+    </div>
+  </div>
+  <hr class="footer-divider" />
+  <div class="footer-bottom">
+    <span>© 2026 Sere Innovations. All rights reserved.</span>
+    <span>Smart incubation systems for small poultry farmers.</span>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu toggle
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  // Close mobile menu on outside click
+  document.addEventListener('click', function(e) {
+    const menu = document.getElementById('mobileMenu');
+    if (menu.classList.contains('open') && !menu.contains(e.target) && !e.target.closest('.hamburger')) {
+      menu.classList.remove('open');
+    }
+  });
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // Form
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('formMsg').style.display = 'block';
+    e.target.reset();
+  }
+</script>
+</body>
+</html>
